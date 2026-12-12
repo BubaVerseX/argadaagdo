@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Pickup rules · წაღების წესები",
+  title: "წაღების წესები · Pickup rules",
   description:
-    "Collect your Lunch Box in person during the pickup window. A missed pickup isn't refunded.",
+    "ლანჩ ბოქსი თავად წაიღე წაღების დროს. გამოტოვებული წაღებისთვის თანხა არ ბრუნდება. Collect your Lunch Box in person during the pickup window. A missed pickup isn't refunded.",
   path: "/pickup-policy",
 });
 

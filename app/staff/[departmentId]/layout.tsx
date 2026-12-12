@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Staff pickups",
-  description: "Department staff page: confirm Lunch Box pickups with the customer's code.",
+  title: "თანამშრომლის გვერდი",
+  description:
+    "განყოფილების თანამშრომლების გვერდი: ლანჩ ბოქსის გაცემა მომხმარებლის კოდით.",
   path: "/staff",
   index: false,
 });

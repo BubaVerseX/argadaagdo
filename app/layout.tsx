@@ -18,14 +18,20 @@ import "./native.css";
 // takes over. app/page.tsx removes the class if there turns out to be no session.
 const sessionHintScript = `try{for(var i=0;i<localStorage.length;i++){if(/^sb-.*-auth-token$/.test(localStorage.key(i))){document.documentElement.classList.add("has-session");break}}}catch(e){}`;
 
+// Used only inside <noscript> below.
+const noScriptCss =
+  '[data-route-loading]{display:none!important}div[hidden][id^="S:"]{display:contents!important}div[hidden][id^="S:"]>nav[data-web-chrome]{order:-1}';
+
+// Georgian, like the page the server renders (lib/useLanguage.ts defaults to ka).
+const appTitle = "არ გადააგდო | გადაარჩინე საკვები თბილისში";
 const appDescription =
-  "Save money on Lunch Boxes of food from verified local Tbilisi businesses. Reserve online, pick up in person, and help reduce food waste.";
+  "დაზოგე ფული თბილისის დადასტურებული ბიზნესების ლანჩ ბოქსებით. დაჯავშნე ონლაინ, წაიღე ადგილზე და შეამცირე საკვების ნარჩენი.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ArGadaagdo | Rescue Good Food in Tbilisi",
-    template: "%s | ArGadaagdo",
+    default: appTitle,
+    template: "%s | არ გადააგდო",
   },
   description: appDescription,
   applicationName: "ArGadaagdo",
@@ -73,14 +79,14 @@ export const metadata: Metadata = {
   // No `url` here: routes without their own openGraph inherit this object,
   // and a root url made every such page claim to be the homepage when shared.
   openGraph: {
-    title: "ArGadaagdo | Rescue Good Food in Tbilisi",
+    title: appTitle,
     description: appDescription,
     siteName: "ArGadaagdo",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ArGadaagdo | Rescue Good Food in Tbilisi",
+    title: appTitle,
     description: appDescription,
   },
 };
@@ -101,6 +107,15 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: sessionHintScript }} />
         <script dangerouslySetInnerHTML={{ __html: nativeBootScript }} />
+        {/* Without JavaScript: React streams finished page parts into hidden
+            <div id="S:…"> blocks after the loading screen (app/loading.tsx)
+            and only a script swaps them in. Show them instead, hide the
+            loading screens, and keep the top bar above the page. */}
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html: `<style>${noScriptCss}</style>`,
+          }}
+        />
       </head>
       <body className="flex min-h-full flex-col">
         {/* App only: puts the launch animation on screen before anything else

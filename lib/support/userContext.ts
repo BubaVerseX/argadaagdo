@@ -396,8 +396,8 @@ export async function buildVisitorSummary({
     `Using: ${isApp ? "the ArGadaagdo app" : "the website argadaagdo.ge"}; current page ${field(path, 80)}`,
     `Payouts right now: ${
       process.env.TBC_SPLIT_ENABLED === "true"
-        ? "businesses with a TBC Bank IBAN get their share with each payment (automatic TBC split); businesses with another bank are paid every Monday for the previous week"
-        : "every business, whatever its bank, is paid every Monday for the previous week (the automatic TBC split is not switched on yet)"
+        ? "businesses with a TBC Bank IBAN get their share with each payment (automatic TBC split); businesses with another bank are paid on the schedule agreed with each of them (weekly, monthly or quarterly)"
+        : "every business, whatever its bank, is paid on the schedule agreed with it (weekly, monthly or quarterly; the automatic TBC split is not switched on yet)"
     }`,
   ];
 

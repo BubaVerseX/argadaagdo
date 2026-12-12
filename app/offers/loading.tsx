@@ -2,7 +2,7 @@ import { LoadingState } from "@/components/LoadingState";
 
 export default function OffersLoading() {
   return (
-    <main className="app-shell px-4 py-8 sm:px-6 md:px-12">
+    <main data-route-loading className="app-shell px-4 py-8 sm:px-6 md:px-12">
       <LoadingState
         title={{
           en: "Loading offers...",

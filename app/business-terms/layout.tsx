@@ -4,7 +4,7 @@ import { buildPageMetadata } from "@/lib/site";
 export const metadata: Metadata = buildPageMetadata({
   title: "ბიზნესის წესები · Business Terms",
   description:
-    "The agreement between a business and ArGadaagdo: food safety, handing over orders, refunds, commission and payouts.",
+    "შეთანხმება ბიზნესსა და „არ გადააგდოს“ შორის: სურსათის უვნებლობა, შეკვეთების გაცემა, თანხის დაბრუნება, საკომისიო და გადარიცხვები. The agreement between a business and ArGadaagdo: food safety, handing over orders, refunds, commission and payouts.",
   path: "/business-terms",
 });
 

@@ -3,8 +3,9 @@ import { BusinessHostGuard } from "@/components/business/BusinessHostGuard";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Monthly report",
-  description: "Printable monthly Lunch Box report for a business.",
+  title: "თვიური ანგარიში",
+  description:
+    "ბიზნესის თვიური ანგარიში ლანჩ ბოქსებზე, დასაბეჭდად.",
   path: "/business/report",
   index: false,
 });

@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Food Rescue Offers",
+  title: "შეთავაზებები",
   description:
-    "Browse discounted Lunch Boxes from verified local businesses in Tbilisi. Reserve online and collect in person.",
+    "ლანჩ ბოქსები ფასდაკლებით თბილისის დადასტურებული ბიზნესებისგან. დაჯავშნე ონლაინ და წაიღე ადგილზე.",
   openGraph: {
-    title: "Food Rescue Offers | ArGadaagdo",
+    title: "შეთავაზებები | არ გადააგდო",
     description:
-      "Discover pickup-only food rescue offers from verified Tbilisi businesses.",
+      "ლანჩ ბოქსები ფასდაკლებით თბილისის დადასტურებული ბიზნესებისგან, ადგილზე წასაღებად.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Food Rescue Offers | ArGadaagdo",
+    title: "შეთავაზებები | არ გადააგდო",
     description:
-      "Discover pickup-only food rescue offers from verified Tbilisi businesses.",
+      "ლანჩ ბოქსები ფასდაკლებით თბილისის დადასტურებული ბიზნესებისგან, ადგილზე წასაღებად.",
   },
 };
 

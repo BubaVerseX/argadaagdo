@@ -351,7 +351,7 @@ create an account):
 | Question | Answer |
 |---|---|
 | Does your app allow users to create an account? | Yes, with email and password |
-| Deletion URL (web page where users can request deletion) | `https://argadaagdo.ge/privacy?lang=en#delete-account` (opens in English; `?lang` must come before `#`) |
+| Deletion URL (web page where users can request deletion) | `https://argadaagdo.ge/delete-account` (dedicated page since 12 Dec 2026, Georgian with an English section, readable without JavaScript; the older `https://argadaagdo.ge/privacy?lang=en#delete-account` still works) |
 | Does the in-app path let users delete their account? | Yes: Profile → Settings → Delete account |
 | Do you provide a way to request deletion of some data without deleting the account? | Yes, by email to `argadaagdo.support@gmail.com` (privacy page says so) |
 

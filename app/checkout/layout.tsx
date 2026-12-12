@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Checkout",
+  title: "დაჯავშნა და გადახდა",
   description:
-    "Reserve and pay for your Lunch Box.",
+    "დაჯავშნე და გადაიხადე ლანჩ ბოქსი.",
   path: "/checkout",
   index: false,
 });

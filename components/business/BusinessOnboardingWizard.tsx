@@ -439,8 +439,8 @@ export function BusinessOnboardingWizard({
                       "TBC: your share arrives automatically with each payment."
                     )
                   : text(
-                      "TBC: წილი ავტომატურად გერიცხება. სხვა ბანკი: წინა კვირის წილს ყოველ ორშაბათს გადმოგირიცხავთ.",
-                      "TBC: your share arrives automatically. Other banks: we send last week's share every Monday."
+                      "TBC: წილი ავტომატურად გერიცხება. სხვა ბანკი: წილს შეთანხმებული გრაფიკით გადმოგირიცხავთ (კვირაში, თვეში ან კვარტალში ერთხელ).",
+                      "TBC: your share arrives automatically. Other banks: we send your share on the schedule we agree (weekly, monthly or quarterly)."
                     )}
               </span>
             </label>

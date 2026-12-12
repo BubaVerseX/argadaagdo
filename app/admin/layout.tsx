@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Admin",
+  title: "ადმინი",
   description:
-    "ArGadaagdo marketplace administration.",
+    "„არ გადააგდოს“ მართვის პანელი.",
   path: "/admin",
   index: false,
 });

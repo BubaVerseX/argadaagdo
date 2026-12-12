@@ -1,9 +1,9 @@
 import { createClient } from "@supabase/supabase-js";
 
-// Public marketplace reads for the app's cached API routes. Uses the anon key
-// with no session, so RLS gives exactly what a signed-out visitor can see.
-// Only public data may ever go through here: these responses are shared by
-// everyone through the CDN.
+// Public marketplace reads for the app's API routes (app/api/native). Uses the
+// anon key with no session, so RLS gives exactly what a signed-out visitor can
+// see. Only public data may ever go through here: these responses are the same
+// for everyone.
 export const FEED_LIMIT = 60;
 
 export const PUBLIC_BUSINESS_COLUMNS = "name, address, business_type";

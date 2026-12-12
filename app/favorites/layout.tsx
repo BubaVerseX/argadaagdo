@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Saved Offers",
+  title: "რჩეულები",
   description:
-    "Your saved food rescue offers.",
+    "შენი შენახული შეთავაზებები.",
   path: "/favorites",
   index: false,
 });

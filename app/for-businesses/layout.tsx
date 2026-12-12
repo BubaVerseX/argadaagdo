@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "For Businesses",
+  title: "ბიზნესისთვის",
   description:
-    "Sell your unsold food as Lunch Boxes to customers in Tbilisi. Apply in a few minutes.",
+    "დღის ბოლოს დარჩენილი საკვები ლანჩ ბოქსების სახით მიჰყიდე თბილისელ მომხმარებლებს. განაცხადის შევსებას რამდენიმე წუთი სჭირდება.",
   path: "/for-businesses",
 });
 

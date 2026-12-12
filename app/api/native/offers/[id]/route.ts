@@ -5,12 +5,8 @@ import {
 } from "@/lib/nativePublicData";
 
 // One public offer, its business rating and reviews, for the app's offer page.
-export const dynamic = "force-static";
-export const revalidate = 20;
-
-export function generateStaticParams() {
-  return [];
-}
+// Read live on every request (see app/api/native/feed/route.ts).
+export const dynamic = "force-dynamic";
 
 export async function GET(
   _request: Request,

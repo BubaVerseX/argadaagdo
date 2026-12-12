@@ -3,9 +3,9 @@ import { BusinessHostGuard } from "@/components/business/BusinessHostGuard";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Business Dashboard",
+  title: "ბიზნეს პანელი",
   description:
-    "Manage your offers, reservations and pickups.",
+    "მართე შეთავაზებები, ჯავშნები და წაღებები.",
   path: "/business/dashboard",
   index: false,
 });

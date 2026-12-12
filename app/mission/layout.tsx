@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Our Mission",
+  title: "ჩვენი მისია",
   description:
-    "Why food waste matters in Georgia and worldwide, and how Lunch Boxes help reduce it.",
+    "რატომ არის საკვების ნარჩენი მნიშვნელოვანი საქართველოსა და მსოფლიოში და როგორ ეხმარება ლანჩ ბოქსი მის შემცირებას.",
   path: "/mission",
 });
 

@@ -2,20 +2,20 @@ import type { Metadata } from "next";
 import DiscoverClient from "./DiscoverClient";
 
 export const metadata: Metadata = {
-  title: "Discover Lunch Boxes",
+  title: "ლანჩ ბოქსების აღმოჩენა",
   description:
-    "Discover popular, newest, best-rated and ending-soon food rescue offers from verified Tbilisi businesses on ArGadaagdo.",
+    "პოპულარული, ახალი, საუკეთესოდ შეფასებული და მალე დასრულებადი შეთავაზებები თბილისის დადასტურებული ბიზნესებისგან.",
   openGraph: {
-    title: "Discover Lunch Boxes | ArGadaagdo",
+    title: "ლანჩ ბოქსების აღმოჩენა | არ გადააგდო",
     description:
-      "Browse popular food rescue offers, best-rated businesses and pickup-only Lunch Boxes in Tbilisi.",
+      "პოპულარული შეთავაზებები, საუკეთესოდ შეფასებული ბიზნესები და ლანჩ ბოქსები თბილისში, ადგილზე წასაღებად.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Discover Lunch Boxes | ArGadaagdo",
+    title: "ლანჩ ბოქსების აღმოჩენა | არ გადააგდო",
     description:
-      "Browse popular food rescue offers, best-rated businesses and pickup-only Lunch Boxes in Tbilisi.",
+      "პოპულარული შეთავაზებები, საუკეთესოდ შეფასებული ბიზნესები და ლანჩ ბოქსები თბილისში, ადგილზე წასაღებად.",
   },
 };
 

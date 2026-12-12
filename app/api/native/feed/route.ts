@@ -5,10 +5,10 @@ import {
   PUBLIC_BUSINESS_COLUMNS,
 } from "@/lib/nativePublicData";
 
-// Public offers for the app home, regenerated at most every 30 seconds. The
-// client still hides whatever expired since then; checkout re-reads live.
-export const dynamic = "force-static";
-export const revalidate = 30;
+// Public offers for the app home, read live on every request. It used to be
+// force-static with revalidate, which prerendered it at build time and could
+// keep serving that build-time (empty) list; checkout re-reads live anyway.
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   const supabase = createPublicSupabaseClient();

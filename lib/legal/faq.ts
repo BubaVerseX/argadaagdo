@@ -128,7 +128,7 @@ export const faqContent: Localized<FaqContent> = {
             id: "cost",
             question: "What does it cost?",
             answer:
-              "There's no monthly fee. We charge a commission only on paid orders, at a rate agreed with you before you start. With a TBC Bank account, TBC splits each payment automatically: your share goes straight to your account and our commission to ours. With another Georgian bank, the payment comes to us and we transfer your share, minus our commission, every Monday for the previous week.",
+              "There's no monthly fee. We charge a commission only on paid orders, at a rate agreed with you before you start. With a TBC Bank account, TBC splits each payment automatically: your share goes straight to your account and our commission to ours. With another Georgian bank, the payment comes to us and we transfer your share, minus our commission, on a schedule agreed with you: weekly, monthly or quarterly.",
           },
           {
             id: "publish",
@@ -281,7 +281,7 @@ export const faqContent: Localized<FaqContent> = {
             id: "cost",
             question: "რა ღირს?",
             answer:
-              "ყოველთვიური გადასახადი არ არის. საკომისიოს ვიღებთ მხოლოდ გადახდილ შეკვეთებზე, განაკვეთით, რომელზეც დაწყებამდე შევთანხმდებით. TBC ბანკის ანგარიშით TBC თითოეულ გადახდას ავტომატურად ყოფს (split): შენი წილი პირდაპირ შენს ანგარიშზე ირიცხება, ჩვენი საკომისიო კი — ჩვენსაზე. სხვა ქართული ბანკის შემთხვევაში გადახდა ჩვენთან შემოდის და შენს წილს, ჩვენი საკომისიოს გამოკლებით, ყოველ ორშაბათს გადმოგირიცხავთ წინა კვირისთვის.",
+              "ყოველთვიური გადასახადი არ არის. საკომისიოს ვიღებთ მხოლოდ გადახდილ შეკვეთებზე, განაკვეთით, რომელზეც დაწყებამდე შევთანხმდებით. TBC ბანკის ანგარიშით TBC თითოეულ გადახდას ავტომატურად ყოფს (split): შენი წილი პირდაპირ შენს ანგარიშზე ირიცხება, ჩვენი საკომისიო კი — ჩვენსაზე. სხვა ქართული ბანკის შემთხვევაში გადახდა ჩვენთან შემოდის და შენს წილს, ჩვენი საკომისიოს გამოკლებით, გადმოგირიცხავთ შენთან შეთანხმებული გრაფიკით: ყოველკვირეულად, ყოველთვიურად ან კვარტალურად.",
           },
           {
             id: "publish",

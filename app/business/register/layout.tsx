@@ -3,9 +3,9 @@ import { BusinessHostGuard } from "@/components/business/BusinessHostGuard";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Register Your Business",
+  title: "ბიზნესის რეგისტრაცია",
   description:
-    "Apply to list your bakery, cafe, restaurant or shop on ArGadaagdo.",
+    "დაარეგისტრირე შენი საცხობი, კაფე, რესტორანი ან მაღაზია „არ გადააგდო“-ზე.",
   path: "/business/register",
 });
 

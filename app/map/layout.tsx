@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pickup places",
+  title: "წაღების ადგილები",
   robots: { index: false, follow: false },
 };
 

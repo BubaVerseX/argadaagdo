@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact",
+  title: "კონტაქტი",
   description:
-    "Get in touch with the ArGadaagdo team about orders, refunds or business partnerships.",
+    "დაგვიკავშირდი შეკვეთების, თანხის დაბრუნების ან ბიზნეს თანამშრომლობის შესახებ.",
   path: "/contact",
 });
 

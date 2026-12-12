@@ -14,6 +14,7 @@ const publicRoutes = [
   { path: "/terms", priority: 0.4, changeFrequency: "yearly" as const },
   { path: "/refund-policy", priority: 0.4, changeFrequency: "yearly" as const },
   { path: "/pickup-policy", priority: 0.4, changeFrequency: "yearly" as const },
+  { path: "/delete-account", priority: 0.3, changeFrequency: "yearly" as const },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "My Orders",
+  title: "შეკვეთები",
   description:
-    "Your reservations, pickup codes and order history.",
+    "შენი ჯავშნები, წაღების კოდები და შეკვეთების ისტორია.",
   path: "/orders",
   index: false,
 });

@@ -23,7 +23,7 @@ export function buildPageMetadata({
   path,
   index = true,
 }: PageMetadataInput) {
-  const fullTitle = `${title} | ArGadaagdo`;
+  const fullTitle = `${title} | არ გადააგდო`;
 
   return {
     title,

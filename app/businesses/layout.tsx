@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Verified Tbilisi Businesses",
+  title: "თბილისის დადასტურებული ბიზნესები",
   description:
-    "Explore verified bakeries, cafes, restaurants and shops publishing Lunch Boxes on ArGadaagdo.",
+    "საცხობები, კაფეები, რესტორნები და მაღაზიები, რომლებიც „არ გადააგდო“-ზე ლანჩ ბოქსებს აქვეყნებენ.",
   openGraph: {
-    title: "Verified Tbilisi Businesses | ArGadaagdo",
+    title: "თბილისის დადასტურებული ბიზნესები | არ გადააგდო",
     description:
-      "Find approved local businesses offering pickup-only Lunch Boxes in Tbilisi.",
+      "იპოვე თბილისის დადასტურებული ბიზნესები, რომლებიც ლანჩ ბოქსებს ადგილზე წასაღებად ყიდიან.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Verified Tbilisi Businesses | ArGadaagdo",
+    title: "თბილისის დადასტურებული ბიზნესები | არ გადააგდო",
     description:
-      "Find approved local businesses offering pickup-only Lunch Boxes in Tbilisi.",
+      "იპოვე თბილისის დადასტურებული ბიზნესები, რომლებიც ლანჩ ბოქსებს ადგილზე წასაღებად ყიდიან.",
   },
 };
 

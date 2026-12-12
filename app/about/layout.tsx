@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Us",
+  title: "ჩვენ შესახებ",
   description:
-    "How ArGadaagdo helps Tbilisi businesses sell surplus food as discounted Lunch Boxes instead of throwing it away.",
+    "როგორ ეხმარება „არ გადააგდო“ თბილისის ბიზნესებს, დარჩენილი საკვები გადაყრის ნაცვლად ლანჩ ბოქსების სახით, ფასდაკლებით გაყიდონ.",
   path: "/about",
 });
 

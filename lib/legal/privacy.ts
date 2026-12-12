@@ -19,8 +19,11 @@ import {
 // - SMS via ubill.ge (lib/sms/ubill.ts), email via Resend (lib/email/send.ts),
 //   payments via TBC (lib/payments/tbc.ts), push via APNs/FCM (lib/push/send.ts),
 //   no analytics/ads SDKs (package.json)
-// - database: Supabase Frankfurt since 6 Nov 2026; the old Sydney project is a
-//   backup copy until 27 Nov 2026 (owner deletes it then)
+// - database: Supabase Frankfurt since 6 Nov 2026. The old Sydney project was
+//   NOT deleted (owner decided 21 Nov 2026 to keep it; it now also runs another
+//   project's bot) and still holds the ArGadaagdo tables as they were before the
+//   move (checked 12 Dec 2026: last rows from 5 Nov 2026). Account deletion
+//   (app/api/account/delete) only reaches the Frankfurt database.
 // - location stays on the device (lib/location.ts); map tiles from OpenFreeMap
 //   (lib/mapStyle.ts); address search via Nominatim (app/api/geocode/route.ts)
 // - help chat: components/SupportChat.tsx + app/api/support (Anthropic API,
@@ -123,7 +126,7 @@ export const privacyContent: Localized<PrivacyContent> = {
         ],
         bullets: [
           "Supabase Inc. (USA): database, sign-in and file storage. Servers in Frankfurt, Germany (EU).",
-          "Old database copy: until 27 November 2026, a backup copy of the database as it was on 6 November 2026 is kept on Supabase servers in Sydney, Australia. It is deleted on that date.",
+          "Old database copy: a copy of the database as it was before the move to Frankfurt on 6 November 2026 is still kept on Supabase servers in Sydney, Australia. It is not used to run the service, and deleting your account does not change it.",
           "Vercel Inc. (USA): website and app servers in Frankfurt, Germany (EU); pages are delivered through Vercel's worldwide network.",
           "Resend Inc. (USA): delivery of emails.",
           "Google LLC (USA): delivery of Android push notifications (Firebase Cloud Messaging) and our support inbox (Gmail).",
@@ -298,7 +301,7 @@ export const privacyContent: Localized<PrivacyContent> = {
         ],
         bullets: [
           "Supabase Inc. (აშშ): მონაცემთა ბაზა, ავტორიზაცია და ფაილების საცავი. სერვერები ფრანკფურტშია, გერმანია (ევროკავშირი).",
-          "მონაცემთა ბაზის ძველი ასლი: 2026 წლის 27 ნოემბრამდე Supabase-ის სერვერებზე სიდნეიში, ავსტრალია, ინახება მონაცემთა ბაზის სარეზერვო ასლი 2026 წლის 6 ნოემბრის მდგომარეობით. ამ თარიღს ის წაიშლება.",
+          "მონაცემთა ბაზის ძველი ასლი: მონაცემთა ბაზის ასლი იმ მდგომარეობით, როგორიც იყო 2026 წლის 6 ნოემბერს ფრანკფურტში გადატანამდე, კვლავ ინახება Supabase-ის სერვერებზე სიდნეიში, ავსტრალია. სერვისის მუშაობისთვის ის არ გამოიყენება და ანგარიშის წაშლა მასზე არ მოქმედებს.",
           "Vercel Inc. (აშშ): ვებსაიტისა და აპლიკაციის სერვერები ფრანკფურტში, გერმანია (ევროკავშირი); გვერდები Vercel-ის მსოფლიო ქსელით მიეწოდება.",
           "Resend Inc. (აშშ): ელფოსტის მიწოდება.",
           "Google LLC (აშშ): Android-ის Push-შეტყობინებების მიწოდება (Firebase Cloud Messaging) და ჩვენი მხარდაჭერის ელფოსტა (Gmail).",

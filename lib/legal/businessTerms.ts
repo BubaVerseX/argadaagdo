@@ -79,7 +79,7 @@ export const businessTermsContent: Localized<BusinessTermsContent> = {
         bullets: [
           "There's no monthly fee. We charge a commission on each paid order at the rate agreed with you before you start; your dashboard report shows it.",
           "We change your rate only after telling you by email at least 30 days in advance. If you don't agree, you can stop before the new rate applies.",
-          "With a TBC Bank account, TBC splits each payment automatically: your share goes straight to your company's account and our commission to ours, on TBC's usual settlement schedule; refunds are taken back the same way. With another Georgian bank, or while TBC has not yet switched on the split, the payment comes to us in full and every Monday we transfer your share, minus our commission, for the previous week's orders (picked up or missed). Refunded orders are not included.",
+          "With a TBC Bank account, TBC splits each payment automatically: your share goes straight to your company's account and our commission to ours, on TBC's usual settlement schedule; refunds are taken back the same way. With another Georgian bank, or while TBC has not yet switched on the split, the payment comes to us in full and we transfer your share, minus our commission, on the payout schedule agreed with you before you start (weekly, monthly or quarterly), for the orders of that period (picked up or missed). Refunded orders are not included.",
           "You are responsible for your own taxes and for any receipts the law requires you to give for your sales.",
         ],
       },
@@ -180,7 +180,7 @@ export const businessTermsContent: Localized<BusinessTermsContent> = {
         bullets: [
           "ყოველთვიური გადასახადი არ არის. თითოეულ გადახდილ შეკვეთაზე ვიღებთ საკომისიოს იმ განაკვეთით, რომელზეც დაწყებამდე შევთანხმდით; მას პანელის ანგარიშში ნახავ.",
           "განაკვეთს ვცვლით მხოლოდ მას შემდეგ, რაც ელფოსტით მინიმუმ 30 დღით ადრე გაცნობებთ. თუ არ ეთანხმები, შეგიძლია ახალი განაკვეთის ამოქმედებამდე შეწყვიტო თანამშრომლობა.",
-          "თუ კომპანიის ანგარიში TBC ბანკშია, TBC თითოეულ გადახდას ავტომატურად ყოფს (split): შენი წილი პირდაპირ კომპანიის ანგარიშზე ირიცხება, ჩვენი საკომისიო კი — ჩვენსაზე, TBC-ის ჩვეულებრივი ანგარიშსწორების ვადებში; თანხის დაბრუნება იმავე გზით ხდება. სხვა ქართულ ბანკში, ან სანამ TBC split-ს ჩართავს, გადახდა სრულად ჩვენთან შემოდის და ყოველ ორშაბათს გადმოგირიცხავთ შენს წილს, ჩვენი საკომისიოს გამოკლებით, წინა კვირის შეკვეთებისთვის (გატანილი ან გაუტანელი). დაბრუნებული შეკვეთები არ შედის.",
+          "თუ კომპანიის ანგარიში TBC ბანკშია, TBC თითოეულ გადახდას ავტომატურად ყოფს (split): შენი წილი პირდაპირ კომპანიის ანგარიშზე ირიცხება, ჩვენი საკომისიო კი — ჩვენსაზე, TBC-ის ჩვეულებრივი ანგარიშსწორების ვადებში; თანხის დაბრუნება იმავე გზით ხდება. სხვა ქართულ ბანკში, ან სანამ TBC split-ს ჩართავს, გადახდა სრულად ჩვენთან შემოდის და შენს წილს, ჩვენი საკომისიოს გამოკლებით, გადმოგირიცხავთ იმ გრაფიკით, რომელზეც დაწყებამდე შევთანხმდით (ყოველკვირეულად, ყოველთვიურად ან კვარტალურად), ამ პერიოდის შეკვეთებისთვის (გატანილი ან გაუტანელი). დაბრუნებული შეკვეთები არ შედის.",
           "შენს გადასახადებზე და კანონით მოთხოვნილ ჩეკებზე (ქვითრებზე) შენ აგებ პასუხს.",
         ],
       },

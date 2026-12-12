@@ -3,9 +3,9 @@ import { buildPageMetadata } from "@/lib/site";
 import SupportContent from "./SupportContent";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Help & Support",
+  title: "დახმარება",
   description:
-    "Help with reservations, pickup codes, cancellations, refunds and business accounts on ArGadaagdo.",
+    "დახმარება ჯავშნებთან, წაღების კოდებთან, გაუქმებასთან, თანხის დაბრუნებასა და ბიზნეს ანგარიშებთან დაკავშირებით.",
   path: "/support",
 });
 

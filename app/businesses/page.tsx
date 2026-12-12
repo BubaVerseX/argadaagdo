@@ -195,7 +195,7 @@ export default function BusinessesPage() {
             </h1>
             <p className="mt-3 max-w-2xl text-base leading-7 text-body md:text-lg">
               {isGeorgian
-                ? "მოძებნე საცხობები, კაფეები, რესტორნები და მაღაზიები, რომლებსაც არ გადააგდოზე ლანჩ ბოქსების გამოქვეყნების უფლება აქვთ."
+                ? "მოძებნე საცხობები, კაფეები, რესტორნები და მაღაზიები, რომლებსაც „არ გადააგდო“-ზე ლანჩ ბოქსების გამოქვეყნების უფლება აქვთ."
                 : "Search bakeries, cafes, restaurants and shops that are approved to publish Lunch Boxes on ArGadaagdo."}
             </p>
           </div>

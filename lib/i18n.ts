@@ -862,7 +862,7 @@ const translations = {
     "home.step4Text": "ისიამოვნე კარგი საკვებით და დაეხმარე ნარჩენის შემცირებას.",
     "home.trustTitle": "შემოწმებული ადგილობრივი ბიზნესები",
     "home.trustMessage":
-      "„არ გადააგდოზე“ ყველა ბიზნესს დამტკიცებამდე ვამოწმებთ.",
+      "„არ გადააგდო“-ზე ყველა ბიზნესს დამტკიცებამდე ვამოწმებთ.",
     "home.trustCardVerifiedTitle": "დადასტურებული ბიზნესები",
     "home.trustCardVerifiedText": "ყველა ბიზნესი დამტკიცებამდე მოწმდება.",
     "home.trustCardPickupTitle": "მხოლოდ ადგილზე წაღება",
@@ -955,9 +955,9 @@ const translations = {
     "businessProfile.activeOffersHint": "ახლა ხელმისაწვდომია",
     "businessProfile.customerReviews": "მომხმარებლის შეფასებები",
     "businessProfile.outOfFive": "5-დან",
-    "businessProfile.trustTitle": "დამტკიცებულია „არ გადააგდოზე“",
+    "businessProfile.trustTitle": "დამტკიცებულია „არ გადააგდო“-ზე",
     "businessProfile.trustMessage":
-      "ეს ბიზნესი „არ გადააგდოზე“ ბოქსების გასაყიდად დამტკიცებულია.",
+      "ეს ბიზნესი „არ გადააგდო“-ზე ბოქსების გასაყიდად დამტკიცებულია.",
     "businessProfile.localBusinessTitle": "ადგილობრივი კვების ბიზნესი",
     "businessProfile.localBusinessText":
       "ეს პროფილი მომხმარებლებს ეხმარება გაიგონ, ვინ ამზადებს ლანჩ ბოქსებს.",

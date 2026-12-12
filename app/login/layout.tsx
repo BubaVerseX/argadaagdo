@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Sign In",
+  title: "შესვლა",
   description:
-    "Sign in or create an ArGadaagdo account to reserve food rescue offers.",
+    "შედი ან შექმენი ანგარიში ლანჩ ბოქსების დასაჯავშნად.",
   path: "/login",
   index: false,
 });

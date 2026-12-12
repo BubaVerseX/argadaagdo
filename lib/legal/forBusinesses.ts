@@ -103,7 +103,7 @@ export const forBusinessesContent: Localized<ForBusinessesContent> = {
     paidTitle: "How you get paid",
     paidItems: [
       "Customers pay online through TBC Bank when they reserve, so every order you hand over is already paid.",
-      "With a TBC Bank account, TBC splits each payment automatically: your share goes straight to your account and our commission to ours. With another Georgian bank, we transfer your share every Monday for the previous week.",
+      "With a TBC Bank account, TBC splits each payment automatically: your share goes straight to your account and our commission to ours. With another Georgian bank, we transfer your share on a schedule agreed with you: weekly, monthly or quarterly.",
       "If a customer cancels at least 2 hours before pickup, they get a full refund and the box goes back on sale.",
       "If a customer misses the pickup window, the order is marked as a missed pickup and the sale stands. You may still hand it over if they come later.",
       "If an order is refunded (a cancellation in time, or an order you couldn't hand over), TBC returns the full amount to the customer, including your share.",
@@ -176,7 +176,7 @@ export const forBusinessesContent: Localized<ForBusinessesContent> = {
     paidTitle: "როგორ იღებ თანხას",
     paidItems: [
       "მომხმარებელი დაჯავშნისას ონლაინ იხდის TBC ბანკის მეშვეობით, ასე რომ ყოველი შეკვეთა, რომელსაც გადასცემ, უკვე გადახდილია.",
-      "TBC ბანკის ანგარიშით TBC თითოეულ გადახდას ავტომატურად ყოფს (split): შენი წილი პირდაპირ შენს ანგარიშზე ირიცხება, ჩვენი საკომისიო კი — ჩვენსაზე. სხვა ქართული ბანკის შემთხვევაში შენს წილს ყოველ ორშაბათს გადმოგირიცხავთ წინა კვირისთვის.",
+      "TBC ბანკის ანგარიშით TBC თითოეულ გადახდას ავტომატურად ყოფს (split): შენი წილი პირდაპირ შენს ანგარიშზე ირიცხება, ჩვენი საკომისიო კი — ჩვენსაზე. სხვა ქართული ბანკის შემთხვევაში შენს წილს გადმოგირიცხავთ შენთან შეთანხმებული გრაფიკით: ყოველკვირეულად, ყოველთვიურად ან კვარტალურად.",
       "თუ მომხმარებელი ჯავშანს წაღებამდე არაუგვიანეს 2 საათისა გააუქმებს, თანხა სრულად უბრუნდება, ბოქსი კი ისევ გასაყიდად ბრუნდება.",
       "თუ მომხმარებელმა წაღების დრო გამოტოვა, შეკვეთა გამოტოვებულ წაღებად მოინიშნება და გაყიდვა ძალაში რჩება. თუ მოგვიანებით მოვიდა, შეგიძლია მაინც გადასცე.",
       "თუ შეკვეთის თანხა ბრუნდება (დროული გაუქმება ან შეკვეთა, რომელიც ვერ გადაეცი), TBC მომხმარებელს სრულ თანხას უბრუნებს, შენი წილის ჩათვლით.",

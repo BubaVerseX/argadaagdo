@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "My Profile",
+  title: "პროფილი",
   description:
-    "Your ArGadaagdo account details.",
+    "შენი ანგარიშის მონაცემები.",
   path: "/profile",
   index: false,
 });
