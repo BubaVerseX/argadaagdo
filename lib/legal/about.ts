@@ -22,7 +22,7 @@ export const aboutContent: Localized<AboutContent> = {
     badge: "About ArGadaagdo",
     title: "Good food shouldn't go to waste.",
     intro:
-      "ArGadaagdo connects food businesses in Tbilisi with people who want good food at a better price.",
+      "ArGadaagdo connects food businesses across Georgia with people who want good food at a better price.",
     sections: [
       {
         title: "What we do",
@@ -33,7 +33,7 @@ export const aboutContent: Localized<AboutContent> = {
       {
         title: "Where we work",
         paragraphs: [
-          "We operate in Tbilisi. Orders are pickup only, straight from the business; there's no delivery.",
+          "We work across Georgia. Orders are pickup only, straight from the business; there's no delivery.",
           operatorSentence("en"),
         ],
       },
@@ -70,7 +70,7 @@ export const aboutContent: Localized<AboutContent> = {
     badge: "არ გადააგდოს შესახებ",
     title: "კარგი საკვები არ უნდა გადაიყაროს.",
     intro:
-      "არ გადააგდო თბილისის კვების ობიექტებს აკავშირებს ადამიანებთან, ვისაც კარგი საკვები უკეთეს ფასად სურს.",
+      "არ გადააგდო საქართველოს კვების ობიექტებს აკავშირებს ადამიანებთან, ვისაც კარგი საკვები უკეთეს ფასად სურს.",
     sections: [
       {
         title: "რას ვაკეთებთ",
@@ -81,7 +81,7 @@ export const aboutContent: Localized<AboutContent> = {
       {
         title: "სად ვმუშაობთ",
         paragraphs: [
-          "ვმუშაობთ თბილისში. შეკვეთას პირდაპირ ბიზნესიდან წაიღებ; მიწოდების სერვისი არ გვაქვს.",
+          "ვმუშაობთ მთელ საქართველოში. შეკვეთას პირდაპირ ბიზნესიდან წაიღებ; მიწოდების სერვისი არ გვაქვს.",
           operatorSentence("ka"),
         ],
       },
