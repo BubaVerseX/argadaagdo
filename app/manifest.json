@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "ArGadaagdo - Food Rescue in Tbilisi",
+  "name": "ArGadaagdo - Food Rescue in Georgia",
   "short_name": "ArGadaagdo",
-  "description": "Reserve discounted leftover food boxes from local Tbilisi businesses and pick them up in store.",
+  "description": "Reserve discounted leftover food boxes from local businesses in Georgia and pick them up in store.",
   "start_url": "/discover",
   "scope": "/",
   "display": "standalone",

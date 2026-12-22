@@ -190,8 +190,8 @@ export default function BusinessesPage() {
             </p>
             <h1 className="mt-3 text-3xl font-semibold leading-tight text-cream sm:text-4xl md:text-5xl">
               {isGeorgian
-                ? "აღმოაჩინე თბილისის დადასტურებული ბიზნესები"
-                : "Discover verified Tbilisi businesses"}
+                ? "აღმოაჩინე დადასტურებული ბიზნესები"
+                : "Discover verified businesses"}
             </h1>
             <p className="mt-3 max-w-2xl text-base leading-7 text-body md:text-lg">
               {isGeorgian

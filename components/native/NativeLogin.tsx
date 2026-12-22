@@ -44,7 +44,7 @@ export default function NativeLogin() {
                 : L("შემოგვიერთდი", "Join ArGadaagdo")}
             </p>
             <p className="text-sm text-body">
-              {L("ლანჩ ბოქსები ფასდაკლებით, თბილისში", "Lunch Boxes at a discount in Tbilisi")}
+              {L("ლანჩ ბოქსები ფასდაკლებით, მთელ საქართველოში", "Lunch Boxes at a discount across Georgia")}
             </p>
           </div>
         </div>

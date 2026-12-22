@@ -188,8 +188,8 @@ export default function NativeProfile() {
     const result = await shareLink({
       title: "ArGadaagdo",
       text: L(
-        "ფასდაკლებული ლანჩ ბოქსები თბილისის კაფეებიდან და საცხობებიდან. სცადე „არ გადააგდო“:",
-        "Discounted Lunch Boxes from Tbilisi cafés and bakeries. Try ArGadaagdo:"
+        "ფასდაკლებული ლანჩ ბოქსები ადგილობრივი კაფეებიდან და საცხობებიდან. სცადე „არ გადააგდო“:",
+        "Discounted Lunch Boxes from local cafés and bakeries. Try ArGadaagdo:"
       ),
       url: INVITE_URL,
     });

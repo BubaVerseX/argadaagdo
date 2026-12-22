@@ -45,7 +45,7 @@ export const forBusinessesContent: Localized<ForBusinessesContent> = {
     heroBadge: "For businesses",
     heroTitle: "Your unsold food still has value.",
     heroSubtitle:
-      "Sell end-of-day surplus as Lunch Boxes to customers in Tbilisi. They pay in advance in the app and collect from you in person.",
+      "Sell end-of-day surplus as Lunch Boxes to customers near you. They pay in advance in the app and collect from you in person.",
     registerLabel: "Register your business",
     talkLabel: "Talk to us first",
     pricingBadge: "Pricing",
@@ -118,7 +118,7 @@ export const forBusinessesContent: Localized<ForBusinessesContent> = {
     heroBadge: "ბიზნესებისთვის",
     heroTitle: "შენს გაუყიდავ საკვებს ჯერ კიდევ აქვს ღირებულება.",
     heroSubtitle:
-      "დღის ბოლოს დარჩენილი საკვები ლანჩ ბოქსების სახით მიჰყიდე თბილისელ მომხმარებლებს. ისინი აპლიკაციაში წინასწარ იხდიან და შეკვეთას შენგან თავად იღებენ.",
+      "დღის ბოლოს დარჩენილი საკვები ლანჩ ბოქსების სახით მიჰყიდე ადგილობრივ მომხმარებლებს. ისინი აპლიკაციაში წინასწარ იხდიან და შეკვეთას შენგან თავად იღებენ.",
     registerLabel: "დაარეგისტრირე ბიზნესი",
     talkLabel: "ჯერ დაგვიკავშირდი",
     pricingBadge: "ფასები",

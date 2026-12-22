@@ -23,9 +23,9 @@ const noScriptCss =
   '[data-route-loading]{display:none!important}div[hidden][id^="S:"]{display:contents!important}div[hidden][id^="S:"]>nav[data-web-chrome]{order:-1}';
 
 // Georgian, like the page the server renders (lib/useLanguage.ts defaults to ka).
-const appTitle = "არ გადააგდო | გადაარჩინე საკვები თბილისში";
+const appTitle = "არ გადააგდო | გადაარჩინე საკვები საქართველოში";
 const appDescription =
-  "დაზოგე ფული თბილისის დადასტურებული ბიზნესების ლანჩ ბოქსებით. დაჯავშნე ონლაინ, წაიღე ადგილზე და შეამცირე საკვების ნარჩენი.";
+  "დაზოგე ფული დადასტურებული ადგილობრივი ბიზნესების ლანჩ ბოქსებით. დაჯავშნე ონლაინ, წაიღე ადგილზე და შეამცირე საკვების ნარჩენი.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -38,8 +38,8 @@ export function ImpactCard({ language, bags, subject, caption, className = "" }:
       language,
       headline,
       subline: isGeorgian
-        ? "argadaagdo.ge · საკვების გადარჩენა თბილისში"
-        : "argadaagdo.ge · Food rescue in Tbilisi",
+        ? "argadaagdo.ge · საკვების გადარჩენა საქართველოში"
+        : "argadaagdo.ge · Food rescue in Georgia",
     });
 
     if (!blob) {
