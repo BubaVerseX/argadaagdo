@@ -43,7 +43,7 @@ export const termsContent: Localized<TermsContent> = {
       {
         title: "What ArGadaagdo is",
         paragraphs: [
-          "ArGadaagdo is an online marketplace. Food businesses in Tbilisi use it to sell food they didn't sell that day as discounted Lunch Boxes. You reserve a Lunch Box in the app, pay online and collect it from the business in person.",
+          "ArGadaagdo is an online marketplace. Food businesses across Georgia use it to sell food they didn't sell that day as discounted Lunch Boxes. You reserve a Lunch Box in the app, pay online and collect it from the business in person.",
           "Each Lunch Box is prepared and sold by the business, which is responsible for the food. ArGadaagdo provides the platform, handles payment through TBC Bank and supports both sides.",
           `${operatorSentence("en")} In these terms, "we" and "us" mean the operator.`,
         ],
@@ -162,7 +162,7 @@ export const termsContent: Localized<TermsContent> = {
       {
         title: "რა არის არ გადააგდო",
         paragraphs: [
-          "არ გადააგდო ონლაინ პლატფორმაა. თბილისის კვების ობიექტები აქ იმ დღეს გაუყიდავ საკვებს ლანჩ ბოქსების სახით, ფასდაკლებით ყიდიან. ლანჩ ბოქსს აპლიკაციაში დაჯავშნი, ონლაინ გადაიხდი და ბიზნესიდან თავად წაიღებ.",
+          "არ გადააგდო ონლაინ პლატფორმაა. საქართველოს კვების ობიექტები აქ იმ დღეს გაუყიდავ საკვებს ლანჩ ბოქსების სახით, ფასდაკლებით ყიდიან. ლანჩ ბოქსს აპლიკაციაში დაჯავშნი, ონლაინ გადაიხდი და ბიზნესიდან თავად წაიღებ.",
           "ლანჩ ბოქსს ამზადებს და ყიდის ბიზნესი, რომელიც საკვებზე პასუხს აგებს. არ გადააგდო უზრუნველყოფს პლატფორმას, გადახდას TBC ბანკის მეშვეობით და ორივე მხარის მხარდაჭერას.",
           `${operatorSentence("ka")} ამ წესებში „ჩვენ“ ოპერატორს ნიშნავს.`,
         ],
