@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Footer from "@/components/Footer";
+import { BagSkeleton } from "@/components/BagSkeleton";
 import Navbar from "@/components/Navbar";
 import { WebBagCard } from "@/components/WebBagCard";
 import type { HomeProps } from "@/components/home/AppHome";
@@ -40,12 +41,12 @@ export function PublicHome({
           </div>
         )}
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="handoff mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {loading && (
             <>
-              <div className="h-80 animate-pulse rounded-[22px] bg-well" />
-              <div className="hidden h-80 animate-pulse rounded-[22px] bg-well sm:block" />
-              <div className="hidden h-80 animate-pulse rounded-[22px] bg-well lg:block" />
+              <BagSkeleton />
+              <BagSkeleton className="hidden sm:block" />
+              <BagSkeleton className="hidden lg:block" />
             </>
           )}
 

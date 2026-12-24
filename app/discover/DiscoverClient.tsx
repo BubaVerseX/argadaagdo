@@ -2,6 +2,7 @@
 
 import { withNativeScreen } from "@/components/native/NativeSwitch";
 import { NativeHomeScreen } from "@/components/native/screens";
+import { BagSkeleton } from "@/components/BagSkeleton";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Notice from "@/components/Notice";
@@ -661,16 +662,13 @@ function DiscoverClient() {
           {loading && (
             <div className="mt-6 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {[1, 2, 3].map((item) => (
-                <div
-                  key={item}
-                  className="h-[360px] animate-pulse rounded-[22px] bg-well"
-                />
+                <BagSkeleton key={item} />
               ))}
             </div>
           )}
 
           {!loading && filteredOffers.length === 0 && (
-            <div className="ui-card mt-6 rounded-[22px] px-5 py-10 text-center sm:px-8">
+            <div className="arrive ui-card mt-6 rounded-[22px] px-5 py-10 text-center sm:px-8">
               <h2 className="text-xl font-semibold text-cream">
                 {offers.length === 0
                   ? t("home.noSurpriseBags")
@@ -700,7 +698,7 @@ function DiscoverClient() {
                     </h2>
                   )}
 
-                  <div className="mt-4 grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 xl:grid-cols-3">
+                  <div className="handoff mt-4 grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 xl:grid-cols-3">
                     {section.offers.map((offer, offerIndex) => {
                       const discount = getDiscountPercent(offer);
                       const originalPrice = getOriginalPrice(offer);

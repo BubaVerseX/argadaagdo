@@ -4,15 +4,18 @@ import {
   languageNames,
   supportedLanguages,
 } from "@/lib/i18n";
+import { useGlide } from "@/lib/useGlide";
 import { useLanguage } from "@/lib/useLanguage";
 
 export default function LanguageSwitcher() {
   const { language, setLanguage, t } = useLanguage();
+  const groupRef = useGlide<HTMLDivElement>(language);
 
   return (
     <div
+      ref={groupRef}
       aria-label={t("language.switcherLabel")}
-      className="ui-well inline-flex rounded-full p-1"
+      className="glide ui-well inline-flex rounded-full p-1"
       role="group"
     >
       {supportedLanguages.map((option) => {
