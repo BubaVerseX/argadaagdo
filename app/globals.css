@@ -959,8 +959,8 @@ html.has-session .public-home {
   width: var(--glide-w);
   height: var(--glide-h);
   border-radius: 9999px;
-  background: var(--card);
-  border: 1px solid var(--line);
+  /* a touch lighter than the group on deep green, where card and well are the same colour */
+  background: color-mix(in srgb, var(--mint) 15%, var(--card));
   transform: translate(var(--glide-x), var(--glide-y));
   opacity: 0;
 }
